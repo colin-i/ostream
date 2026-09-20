@@ -38,8 +38,13 @@ if pix!=(NULL)
 		sd b;set b write_jpeg(f,pix,q)
 		if b=1
 			call exit(0)
+		else
+			call puts("write jpeg error")
 		end
+	else
+		call puts("dest open error")
 	end
+else
+	call puts("pixbuf from file error")
 end
-call puts("error")
 call exit(1)
