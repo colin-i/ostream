@@ -13,13 +13,13 @@ sudo apt-get install ovideo
 ```
 \
 On openSUSE(i586), run the following as __root__:\
-For openSUSE Tumbleweed:
-```sh
-zypper addrepo https://download.opensuse.org/repositories/home:costin/openSUSE_Tumbleweed/home:costin.repo
-```
 For openSUSE Leap:
 ```sh
 zypper addrepo https://download.opensuse.org/repositories/home:costin/openSUSE_Leap_15.6/home:costin.repo
+```
+For openSUSE Tumbleweed:
+```sh
+zypper addrepo https://download.opensuse.org/repositories/home:costin/openSUSE_Tumbleweed/home:costin.repo
 ```
 And:
 ```sh
